@@ -4,3 +4,4 @@ Flask
 Werkzeug
 stripe
 Jinja2
+db-sqlite3
